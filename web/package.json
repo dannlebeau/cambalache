@@ -15,9 +15,9 @@
   },
   "dependencies": {
     "@nuxtjs/supabase": "2.1.0",
-    "nuxt": "4.7.0",
-    "vue": "3.5.46",
-    "vue-router": "5.5.3"
+    "nuxt": "4.7.1",
+    "vue": "3.5.47",
+    "vue-router": "5.6.1"
   },
   "devDependencies": {
     "@nuxt/eslint": "1.17.0",
@@ -27,6 +27,6 @@
     "happy-dom": "21.0.4",
     "typescript": "7.0.2",
     "vitest": "5.1.2",
-    "vue-tsc": "3.3.14"
+    "vue-tsc": "3.4.0"
   }
 }
