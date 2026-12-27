@@ -3,7 +3,7 @@
 # tiempo de ejecución por NUXT_PUBLIC_SUPABASE_URL y NUXT_PUBLIC_SUPABASE_KEY.
 
 # node:24-alpine fijado por digest; Dependabot lo mantiene al día.
-FROM node:26-alpine@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5 AS build
+FROM node:26-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33 AS build
 WORKDIR /app
 
 # Dependencias primero (capa cacheable). Sin scripts de instalación: el postinstall de
@@ -15,7 +15,7 @@ RUN npm ci --ignore-scripts
 COPY web/ web/
 RUN npm run build --workspace web
 
-FROM node:26-alpine@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5
+FROM node:26-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33
 WORKDIR /app
 ENV NODE_ENV=production HOST=0.0.0.0 PORT=3000
 # .output trae el servidor y sus dependencias; no hace falta node_modules.
